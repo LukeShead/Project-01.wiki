@@ -10,4 +10,8 @@ In order to implement the code, I used a method of finding code online, learning
 
 ### Coding standards.
 
-I used tabs to make my work look better for me, by being able to place them all in a structure I was able to read the code better, this is my standard of coding and it helps me understand what functions go where.
+I used tabs to make my work look better for me, by being able to place them all in a structure I was able to read the code better, this is my standard of coding and it helps me understand what functions go with what variables, for example I will put certain lines of text further to the right since people read left to right, having something to distinguish the code helps.
+
+### Debugging.
+
+With debugging I had to attempt to debug the code myself, this is because notepad does not have any forms of debugging available which means errors needed to be found and fixed myself.
